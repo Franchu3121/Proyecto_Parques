@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Parques</string>
+    <string name="action_settings">Ajustes</string>
+
+    <string name="deletePark">Eliminar Parque</string>
+    <string name="askDeletePark">¿Estás seguro de que quieres eliminar</string>
+    <string name="actionCancelled">Acción cancelada</string>
+
+    <string name="next">Siguiente</string>
+    <string name="previous">Anterior</string>
+</resources>

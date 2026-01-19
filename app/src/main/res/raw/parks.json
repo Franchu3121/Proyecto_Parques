@@ -1,0 +1,28 @@
+{
+  "parks": [
+    {
+      "name": "Parque del Retiro",
+      "desc": "El pulmón verde de Madrid, lleno de cultura y ocio.",
+      "phone": "915 55 55 55",
+      "website": "https://www.madrid.es",
+      "openingTime": "06:00",
+      "closingTime": "22:00",
+      "sports": true,
+      "children": true,
+      "bar": true,
+      "pets": true
+    },
+    {
+      "name": "Parque Güell",
+      "desc": "Famoso parque con obras arquitectónicas de Gaudí.",
+      "phone": "934 09 18 31",
+      "website": "https://parkguell.barcelona",
+      "openingTime": "09:30",
+      "closingTime": "19:30",
+      "sports": false,
+      "children": true,
+      "bar": false,
+      "pets": false
+    }
+  ]
+}
